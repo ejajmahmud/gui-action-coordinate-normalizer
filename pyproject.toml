@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gui-action-coordinate-normalizer"
+version = "0.1.0"
+description = "Normalizes GUI click, drag, and scroll coordinates across DPI scales, letterbox padding, and crop transforms"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+gui-action-coordinate-normalizer = "gui_action_coordinate_normalizer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["gui_action_coordinate_normalizer*"]
